@@ -1,7 +1,7 @@
 Bievenidos a fisicamate wiki!
 La física (del latín physica, y este del griego antiguo φυσικός, «natural, relativo a la naturaleza»)3​ es la ciencia natural que estudia los componentes fundamentales del Universo, la energía, la materia, el espacio-tiempo y las interacciones fundamentales.4​ La física es una ciencia básica estrechamente vinculada con las matemáticas y la lógica en la formulación y cuantificación de sus principios.[cita requerida]
 
-![fisica](https://www.google.com/search?q=fisica&rlz=1C1CHBD_esSV890SV890&hl=es&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjJ9LXlsJnuAhVJuVkKHcwXD5QQ_AUoAXoECBEQAw&biw=1920&bih=912#imgrc=NgNEk69UcHWssM)
+![fisica](https://cdn.diferenciador.com/imagenes/ramas-de-la-fisica-og.jpg)
 
 El alcance de la física es extraordinariamente amplio y puede incluir estudios tan diversos como la mecánica cuántica, la física teórica o la óptica.5​ La física moderna se orienta a una especialización creciente, donde los investigadores tienden a enfocar áreas particulares más que a ser universalistas, como lo fueron Albert Einstein o Lev Landau, que trabajaron en una multiplicidad de áreas.[cita requerida]
 
